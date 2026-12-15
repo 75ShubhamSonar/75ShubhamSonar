@@ -155,6 +155,35 @@ for programming assessments.
 
 <td width="50%" align="center">
 
+
+
+
+
+
+<td width="50%" align="center">
+
+<h3>📚 InsightAI – AI-Powered Data Analytics Assistant</h3>
+
+eveloping an AI-powered analytics application to upload, process,
+and analyze structured CSV and Excel datasets.
+
+<br><br>
+
+<a href="https://github.com/75ShubhamSonar/">
+<img src="https://img.shields.io/badge/VIEW%20PROJECT-181717?style=for-the-badge&logo=github"/>
+</a>
+
+</td>
+
+
+
+
+
+
+
+
+
+
 <h3>🛒 𝑨𝒎𝒂𝒛𝒐𝒏</h3>
 
 E-commerce focused web development project.
