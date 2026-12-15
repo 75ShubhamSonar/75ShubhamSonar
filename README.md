@@ -119,7 +119,7 @@ backend technologies and Artificial Intelligence.
 <table>
 <tr>
 
-<td width="50%" align="center">
+<td width="40%" align="center">
 
 <h3>📚 𝑹𝑪𝑷 𝑳𝒊𝒃𝒓𝒂𝒓𝒚</h3>
 
@@ -134,7 +134,7 @@ users and library operations.
 
 </td>
 
-<td width="50%" align="center">
+<td width="40%" align="center">
 
 <h3>💻 𝑪𝒐𝒅𝒊𝒏𝒈 𝑬𝒙𝒂𝒎𝒊𝒏𝒂𝒕𝒊𝒐𝒏</h3>
 
@@ -155,7 +155,7 @@ for programming assessments.
 
 
 
-<td width="50%" align="center">
+<td width="40%" align="center">
 
 <h3>📚 InsightAI – AI-Powered Data Analytics Assistant</h3>
 
@@ -164,7 +164,7 @@ and analyze structured CSV and Excel datasets.
 
 <br><br>
 
-<a href="https://github.com/75ShubhamSonar/">
+<a href="https://github.com/75ShubhamSonar/InsightAI-AI-Powered-Data-Analytics-Assistant-">
 <img src="https://img.shields.io/badge/VIEW%20PROJECT-181717?style=for-the-badge&logo=github"/>
 </a>
 
@@ -172,7 +172,7 @@ and analyze structured CSV and Excel datasets.
 
 
 
-<td width="50%" align="center">
+<td width="40%" align="center">
 <h3>🛒 𝑨𝒎𝒂𝒛𝒐𝒏</h3>
 
 E-commerce focused web development project.
@@ -185,7 +185,7 @@ E-commerce focused web development project.
 
 </td>
 
-<td width="50%" align="center">
+<td width="40%" align="center">
 
 <h3>💍 𝑾𝒆𝒅𝒅𝒊𝒏𝒈 𝑾𝒆𝒃𝒔𝒊𝒕𝒆</h3>
 
