@@ -153,11 +153,6 @@ for programming assessments.
 
 <tr>
 
-<td width="50%" align="center">
-
-
-
-
 
 
 <td width="50%" align="center">
@@ -177,13 +172,7 @@ and analyze structured CSV and Excel datasets.
 
 
 
-
-
-
-
-
-
-
+<td width="50%" align="center">
 <h3>🛒 𝑨𝒎𝒂𝒛𝒐𝒏</h3>
 
 E-commerce focused web development project.
